@@ -1,1 +1,108 @@
-[]
+[
+  {
+    "id": "4446277969349080053",
+    "title": "OpenAI Rolls Out GPT-6.3 Astra With Native Audio and Video Understanding",
+    "link": "https://www.provideocoalition.com/gpt-6-3-astra-audio-video-understanding/",
+    "source": "ProVideo Coalition",
+    "category": "AI",
+    "impact_score": 8,
+    "what_is_new": "OpenAI is rolling out GPT-6.3 Astra, a multimodal model featuring native audio and video understanding. It tokenizes sound directly rather than relying on transcripts and encodes video frames in groups to reduce token usage while detecting subtle motion and audio-visual sync.",
+    "why_it_matters": "For post-production, VFX, and media workflows, native audio-video tokenization enables automated footage logging, sound-to-action cue detection, and nuance-aware dialogue analysis at lower token costs.",
+    "how_to_learn": "Test GPT-6.3 Astra through OpenAI's API or platform with sample raw production clips containing overlapping dialogue, ambient noise, and complex motion to benchmark its frame-grouping accuracy and latency.",
+    "tags": [
+      "Multimodal AI",
+      "Video Understanding",
+      "Audio Processing",
+      "OpenAI"
+    ],
+    "published_at": "2026-12-14T17:53:15.119531+00:00"
+  },
+  {
+    "id": "5215130005404464794",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "source": "Google DeepMind News",
+    "category": "AI",
+    "impact_score": 8,
+    "what_is_new": "AlphaFold Kinome uses 3D protein structure prediction to systematically map how cells transmit internal signals across six species.",
+    "why_it_matters": "It provides structural biology researchers and biotech developers with a cross-species blueprint of kinase signaling networks to accelerate disease research and drug discovery.",
+    "how_to_learn": "Read the official AlphaFold Kinome release notes and explore the open structural datasets to inspect specific kinase interaction maps.",
+    "tags": [
+      "AI Research",
+      "Bioinformatics",
+      "AlphaFold"
+    ],
+    "published_at": "2026-12-14T17:52:36.411916+00:00"
+  },
+  {
+    "id": "8721609412326238596",
+    "title": "Easing power grid congestion",
+    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "source": "Google DeepMind News",
+    "category": "AI",
+    "impact_score": 8,
+    "what_is_new": "CANOS-PST and CANOS-Switch have been introduced as specialized models that enable grid operators to relieve power grid congestion in milliseconds.",
+    "why_it_matters": "Real-time grid optimization helps developers and utility operators balance fluctuating loads and integrate renewable energy without waiting for slow conventional solvers.",
+    "how_to_learn": "Read the technical announcement and research paper detailing the CANOS-PST and CANOS-Switch architectures and their performance on power flow benchmarks.",
+    "tags": [
+      "AI Research",
+      "Energy",
+      "Optimization",
+      "Infrastructure"
+    ],
+    "published_at": "2026-12-14T17:52:27.575203+00:00"
+  },
+  {
+    "id": "8891111078663990637",
+    "title": "Introducing GPT‑6.3 Astra",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": "OpenAI News",
+    "category": "AI",
+    "impact_score": 8,
+    "what_is_new": "GPT-6.3 Astra has been introduced as a new flagship AI model built to handle complex, high-difficulty workloads.",
+    "why_it_matters": "New flagship model releases raise the capability ceiling for developers, creators, and studios relying on AI for advanced reasoning, coding, and demanding production tasks.",
+    "how_to_learn": "Review the official release announcement and documentation, then test GPT-6.3 Astra against your hardest existing prompts or evaluation benchmarks.",
+    "tags": [
+      "LLM",
+      "Flagship Model",
+      "AI Release"
+    ],
+    "published_at": "2026-12-14T17:52:07.634287+00:00"
+  },
+  {
+    "id": "7820966010472748925",
+    "title": "The Open Data Behind Nemotron Models",
+    "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "source": "Hugging Face - Blog",
+    "category": "AI",
+    "impact_score": 7,
+    "what_is_new": "Details the open-source datasets, curation pipelines, and data composition used to train NVIDIA's Nemotron language models.",
+    "why_it_matters": "Provides AI developers and researchers with transparent, reproducible training data resources to improve custom fine-tuning and open-weight model development.",
+    "how_to_learn": "Review the article's dataset breakdown and explore the released Nemotron data repositories on Hugging Face to test them in your training pipeline.",
+    "tags": [
+      "Open Source",
+      "Datasets",
+      "LLM Training",
+      "NVIDIA"
+    ],
+    "published_at": "2026-12-14T17:51:57.482876+00:00"
+  },
+  {
+    "id": "8076527251194834394",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "link": "https://huggingface.co/blog/hf-s3ream",
+    "source": "Hugging Face - Blog",
+    "category": "AI",
+    "impact_score": 7,
+    "what_is_new": "A streaming copy workflow and tooling capability for transferring petabyte-scale datasets directly from Amazon S3 into Hugging Face Buckets.",
+    "why_it_matters": "ML engineers and AI teams managing massive training corpora can migrate or sync large datasets to Hugging Face storage without needing intermediate local disk staging.",
+    "how_to_learn": "Read the Hugging Face announcement and documentation on Buckets and S3 streaming transfers, then test the workflow on a small sample S3 prefix before running full-scale migrations.",
+    "tags": [
+      "Data Pipelines",
+      "Hugging Face",
+      "Cloud Storage",
+      "MLOps"
+    ],
+    "published_at": "2026-12-14T17:51:44.767191+00:00"
+  }
+]

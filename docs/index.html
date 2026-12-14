@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Innovation Radar — VFX, AI, Filmmaking & Tech</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background: #09090b; color: #f4f4f5; font-family: Inter, system-ui, sans-serif; }
+    .card { background: #18181b; border: 1px solid #27272a; transition: border-color 0.2s; }
+    .card:hover { border-color: #52525b; }
+  </style>
+</head>
+<body class="min-h-screen p-4 md:p-8 max-w-6xl mx-auto">
+  <header class="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-zinc-800 pb-6">
+    <div>
+      <h1 class="text-3xl font-bold tracking-tight text-white">Innovation Radar</h1>
+      <p class="text-zinc-400 text-sm mt-1">Autonomous breakthroughs in VFX, AI, Filmmaking & Tech</p>
+    </div>
+    <div class="w-full md:w-80">
+      <input id="search" type="text" placeholder="Search tools, models, tags..."
+        class="w-full px-4 py-2 rounded-lg bg-zinc-900 border border-zinc-700 text-sm text-white focus:outline-none focus:border-indigo-500" />
+    </div>
+  </header>
+
+  <div id="filters" class="flex flex-wrap gap-2 mb-6"></div>
+  <div id="grid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+  <p id="empty" class="hidden text-center text-zinc-500 py-16">No matching innovations found yet.</p>
+
+  <script>
+    const CATEGORIES = ["All", "VFX", "AI", "Filmmaking", "Tech", "Saved"];
+    let allItems = [];
+    let activeCat = "All";
+    let savedIds = new Set(JSON.parse(localStorage.getItem("radar_saved") || "[]"));
+
+    const badgeColors = {
+      VFX: "bg-purple-500/20 text-purple-300 border-purple-500/30",
+      AI: "bg-emerald-500/20 text-emerald-300 border-emerald-500/30",
+      Filmmaking: "bg-amber-500/20 text-amber-300 border-amber-500/30",
+      Tech: "bg-sky-500/20 text-sky-300 border-sky-500/30",
+    };
+
+    function renderFilters() {
+      const container = document.getElementById("filters");
+      container.innerHTML = CATEGORIES.map(cat => {
+        const active = cat === activeCat
+          ? "bg-indigo-600 text-white border-indigo-500"
+          : "bg-zinc-900 text-zinc-400 border-zinc-800 hover:text-white";
+        const label = cat === "Saved" ? `Saved (${savedIds.size})` : cat;
+        return `<button onclick="setCategory('${cat}')" class="px-3.5 py-1.5 rounded-full text-xs font-medium border ${active}">${label}</button>`;
+      }).join("");
+    }
+
+    function setCategory(cat) {
+      activeCat = cat;
+      renderFilters();
+      renderGrid();
+    }
+
+    function toggleSave(id) {
+      savedIds.has(id) ? savedIds.delete(id) : savedIds.add(id);
+      localStorage.setItem("radar_saved", JSON.stringify([...savedIds]));
+      renderFilters();
+      renderGrid();
+    }
+
+    function renderGrid() {
+      const q = document.getElementById("search").value.toLowerCase();
+      const filtered = allItems.filter(item => {
+        const matchCat = activeCat === "All"
+          || (activeCat === "Saved" && savedIds.has(item.id))
+          || item.category === activeCat;
+        const haystack = `${item.title} ${item.what_is_new} ${item.why_it_matters} ${item.tags.join(" ")}`.toLowerCase();
+        return matchCat && haystack.includes(q);
+      });
+
+      const grid = document.getElementById("grid");
+      document.getElementById("empty").classList.toggle("hidden", filtered.length > 0);
+
+      grid.innerHTML = filtered.map(item => {
+        const date = new Date(item.published_at).toLocaleDateString(undefined, { month: "short", day: "numeric" });
+        const isSaved = savedIds.has(item.id);
+        return `
+          <article class="card rounded-xl p-5 flex flex-col justify-between gap-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full border ${badgeColors[item.category] || ""}">${item.category}</span>
+                  <span class="text-xs text-zinc-400">Impact ${item.impact_score}/10</span>
+                </div>
+                <span class="text-xs text-zinc-500">${date}</span>
+              </div>
+              <h2 class="text-lg font-semibold text-white leading-snug mb-3">
+                <a href="${item.link}" target="_blank" rel="noopener" class="hover:text-indigo-400">${item.title}</a>
+              </h2>
+              <div class="space-y-2.5 text-sm text-zinc-300">
+                <p><span class="text-zinc-500 font-medium">What's new:</span> ${item.what_is_new}</p>
+                <p><span class="text-zinc-500 font-medium">Why it matters:</span> ${item.why_it_matters}</p>
+                <p class="p-2.5 rounded-lg bg-zinc-900/90 border border-zinc-800 text-indigo-200">
+                  <span class="text-indigo-400 font-semibold">Learn / Test:</span> ${item.how_to_learn}
+                </p>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-zinc-800/80">
+              <div class="flex flex-wrap gap-1.5">
+                ${item.tags.map(t => `<span class="text-[11px] px-2 py-0.5 rounded bg-zinc-800 text-zinc-400">#${t}</span>`).join("")}
+              </div>
+              <div class="flex items-center gap-3 shrink-0 ml-2">
+                <button onclick="toggleSave('${item.id}')" class="text-xs ${isSaved ? "text-amber-400" : "text-zinc-400 hover:text-white"}">
+                  ${isSaved ? "★ Saved" : "☆ Save"}
+                </button>
+                <a href="${item.link}" target="_blank" rel="noopener" class="text-xs font-medium text-indigo-400 hover:text-indigo-300">Source →</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    document.getElementById("search").addEventListener("input", renderGrid);
+
+    fetch("./data/news.json")
+      .then(r => r.ok ? r.json() : [])
+      .then(data => { allItems = data; renderFilters(); renderGrid(); })
+      .catch(() => { renderFilters(); renderGrid(); });
+  </script>
+</body>
+</html>

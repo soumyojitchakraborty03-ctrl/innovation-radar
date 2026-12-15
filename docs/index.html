@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Innovation Radar — VFX, AI, Filmmaking & Tech</title>
+  <title>Innovation Radar — Creator Briefs</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     body { background: #09090b; color: #f4f4f5; font-family: Inter, system-ui, sans-serif; }
@@ -15,10 +15,10 @@
   <header class="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-zinc-800 pb-6">
     <div>
       <h1 class="text-3xl font-bold tracking-tight text-white">Innovation Radar</h1>
-      <p class="text-zinc-400 text-sm mt-1">Autonomous breakthroughs in VFX, AI, Filmmaking & Tech</p>
+      <p class="text-zinc-400 text-sm mt-1">Video-ready breakthroughs in VFX, AI, Filmmaking &amp; Tech</p>
     </div>
     <div class="w-full md:w-80">
-      <input id="search" type="text" placeholder="Search tools, models, tags..."
+      <input id="search" type="text" placeholder="Search hooks, tools, tags..."
         class="w-full px-4 py-2 rounded-lg bg-zinc-900 border border-zinc-700 text-sm text-white focus:outline-none focus:border-indigo-500" />
     </div>
   </header>
@@ -64,13 +64,57 @@
       renderGrid();
     }
 
+    function renderCardBody(item) {
+      if (item.viral_hook) {
+        const pros = (item.pros || []).map(p => `<li>${p}</li>`).join("");
+        const cons = (item.cons || []).map(c => `<li>${c}</li>`).join("");
+        return `
+          <div class="p-3 rounded-lg bg-amber-500/10 border border-amber-500/30 text-amber-200 text-sm mb-3">
+            <span class="text-amber-400 font-semibold uppercase text-[11px] tracking-wider block mb-0.5">3-Sec Hook</span>
+            "${item.viral_hook}"
+          </div>
+          <div class="space-y-2.5 text-sm text-zinc-300">
+            <p><span class="text-zinc-500 font-medium">Summary &amp; Context:</span> ${item.summary_and_context}</p>
+            <p><span class="text-zinc-500 font-medium">Real-Life Example:</span> ${item.real_life_example}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+              <div class="p-2.5 rounded-lg bg-emerald-950/40 border border-emerald-900/50">
+                <span class="text-emerald-400 font-semibold text-xs block mb-1">Pros</span>
+                <ul class="list-disc list-inside text-xs text-emerald-100/90 space-y-1">${pros}</ul>
+              </div>
+              <div class="p-2.5 rounded-lg bg-rose-950/40 border border-rose-900/50">
+                <span class="text-rose-400 font-semibold text-xs block mb-1">Cons / Catch</span>
+                <ul class="list-disc list-inside text-xs text-rose-100/90 space-y-1">${cons}</ul>
+              </div>
+            </div>
+            <div class="p-2.5 rounded-lg bg-zinc-900/90 border border-zinc-800 text-indigo-200 text-xs space-y-1.5">
+              <p><span class="text-indigo-400 font-semibold">Visual / B-Roll:</span> ${item.visual_cue}</p>
+              <p><span class="text-indigo-400 font-semibold">Comment CTA:</span> ${item.comment_cta}</p>
+            </div>
+          </div>
+        `;
+      }
+      // Fallback for earlier archive items
+      return `
+        <div class="space-y-2.5 text-sm text-zinc-300">
+          <p><span class="text-zinc-500 font-medium">What's new:</span> ${item.what_is_new || ""}</p>
+          <p><span class="text-zinc-500 font-medium">Why it matters:</span> ${item.why_it_matters || ""}</p>
+          <p class="p-2.5 rounded-lg bg-zinc-900/90 border border-zinc-800 text-indigo-200">
+            <span class="text-indigo-400 font-semibold">Learn / Test:</span> ${item.how_to_learn || ""}
+          </p>
+        </div>
+      `;
+    }
+
     function renderGrid() {
       const q = document.getElementById("search").value.toLowerCase();
       const filtered = allItems.filter(item => {
         const matchCat = activeCat === "All"
           || (activeCat === "Saved" && savedIds.has(item.id))
           || item.category === activeCat;
-        const haystack = `${item.title} ${item.what_is_new} ${item.why_it_matters} ${item.tags.join(" ")}`.toLowerCase();
+        const haystack = [
+          item.title, item.viral_hook, item.summary_and_context, item.real_life_example,
+          item.what_is_new, item.why_it_matters, ...(item.tags || [])
+        ].filter(Boolean).join(" ").toLowerCase();
         return matchCat && haystack.includes(q);
       });
 
@@ -93,17 +137,11 @@
               <h2 class="text-lg font-semibold text-white leading-snug mb-3">
                 <a href="${item.link}" target="_blank" rel="noopener" class="hover:text-indigo-400">${item.title}</a>
               </h2>
-              <div class="space-y-2.5 text-sm text-zinc-300">
-                <p><span class="text-zinc-500 font-medium">What's new:</span> ${item.what_is_new}</p>
-                <p><span class="text-zinc-500 font-medium">Why it matters:</span> ${item.why_it_matters}</p>
-                <p class="p-2.5 rounded-lg bg-zinc-900/90 border border-zinc-800 text-indigo-200">
-                  <span class="text-indigo-400 font-semibold">Learn / Test:</span> ${item.how_to_learn}
-                </p>
-              </div>
+              ${renderCardBody(item)}
             </div>
             <div class="flex items-center justify-between pt-3 border-t border-zinc-800/80">
               <div class="flex flex-wrap gap-1.5">
-                ${item.tags.map(t => `<span class="text-[11px] px-2 py-0.5 rounded bg-zinc-800 text-zinc-400">#${t}</span>`).join("")}
+                ${(item.tags || []).map(t => `<span class="text-[11px] px-2 py-0.5 rounded bg-zinc-800 text-zinc-400">#${t}</span>`).join("")}
               </div>
               <div class="flex items-center gap-3 shrink-0 ml-2">
                 <button onclick="toggleSave('${item.id}')" class="text-xs ${isSaved ? "text-amber-400" : "text-zinc-400 hover:text-white"}">

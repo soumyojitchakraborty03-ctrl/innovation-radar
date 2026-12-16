@@ -1,5 +1,89 @@
 [
   {
+    "id": "1818738087880619535",
+    "title": "Gemini’s computer use is now free on Mac",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "source": "AI | The Verge",
+    "category": "AI",
+    "impact_score": 8,
+    "viral_hook": "Google just made AI take over your Mac mouse and keyboard for free.",
+    "summary_and_context": "Google rolled out Gemini's computer-use feature for free inside the macOS app, letting the AI click, type, and navigate software inside a background window. Until now, autonomous desktop agents were mostly locked behind pricey developer APIs or paid subscriptions, making this a major leap for everyday AI workflows.",
+    "real_life_example": "Imagine dropping a stack of client PDFs into Gemini and watching a live preview window as it pulls every spec and fills out web forms while you keep editing.",
+    "pros": [
+      "Completely free inside the macOS Gemini app with zero developer setup required.",
+      "Runs in a background window with a live preview so it does not hijack your main screen."
+    ],
+    "cons": [
+      "Currently restricted to Mac users, leaving Windows and Linux workflows out.",
+      "Giving an AI control over desktop apps introduces privacy concerns and potential misclick errors."
+    ],
+    "visual_cue": "Screen recording showing a split-screen with Gemini chat on one side and a live miniature window automatically copying data from a PDF into a browser form.",
+    "comment_cta": "Would you trust an AI to click around your computer in the background, or is that too risky?",
+    "tags": [
+      "Gemini",
+      "AI Agents",
+      "macOS",
+      "Automation"
+    ],
+    "published_at": "2026-12-16T07:03:51.626937+00:00"
+  },
+  {
+    "id": "2394747084775403479",
+    "title": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "OpenAI News",
+    "category": "AI",
+    "impact_score": 8,
+    "viral_hook": "AI just uncovered a smarter way to exploit one of the internet's biggest web servers.",
+    "summary_and_context": "OpenAI used its specialized GPT-6 Cyber model and a technique called dynamic weird machine programming to test an NGINX HTTP/2 vulnerability. Previously considered hard to abuse, this research proves AI can chain subtle software quirks into reliable exploits much faster than human researchers thought.",
+    "real_life_example": "If you host a portfolio, online store, or client video review portal on standard web servers, defenders can now use AI to stress-test and patch hidden flaws before automated attackers weaponize them.",
+    "pros": [
+      "Helps security teams discover and fix complex vulnerabilities before bad actors do",
+      "Proves specialized AI can automate deep systems-level security analysis"
+    ],
+    "cons": [
+      "Lowers the barrier for malicious hackers to turn obscure bugs into working exploits",
+      "Creates an escalating arms race between AI attackers and automated server defenses"
+    ],
+    "visual_cue": "Split screen showing fast-scrolling NGINX server logs on the left and an animated node graph lighting up a hidden vulnerability chain on the right.",
+    "comment_cta": "Should AI labs publish cyber-exploit breakthroughs publicly, or keep them locked behind closed doors?",
+    "tags": [
+      "AI Security",
+      "OpenAI",
+      "Cybersecurity",
+      "Research"
+    ],
+    "published_at": "2026-12-16T07:02:24.992533+00:00"
+  },
+  {
+    "id": "8468687682859037709",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "source": "Hugging Face - Blog",
+    "category": "AI",
+    "impact_score": 7,
+    "viral_hook": "Standard AI models are terrible at reading spreadsheets, until NVIDIA changed the game.",
+    "summary_and_context": "NVIDIA and Kumo-Labs just introduced a tabular language prediction model that brings tabular in-context learning directly to LLMs. Historically, language models struggled to predict patterns from raw tables and databases without tedious custom training, making native structured-data reasoning a major leap.",
+    "real_life_example": "An independent producer or small studio can drop raw production budgets and box-office spreadsheets straight into an AI to forecast profits without writing SQL or Python.",
+    "pros": [
+      "Learns and predicts from new spreadsheets on the fly without expensive fine-tuning",
+      "Bridges conversational AI reasoning with structured relational database accuracy"
+    ],
+    "cons": [
+      "Uploading sensitive company tables raises major data privacy and security concerns",
+      "Large multi-table enterprise databases can still overwhelm context limits and GPU memory"
+    ],
+    "visual_cue": "Screen recording of a cluttered spreadsheet morphing into clean, glowing predictive graphs inside an AI prompt interface.",
+    "comment_cta": "Would you trust an AI to read your financial spreadsheets and predict your next big move?",
+    "tags": [
+      "NVIDIA",
+      "Tabular AI",
+      "LLMs",
+      "Data Science"
+    ],
+    "published_at": "2026-12-16T07:01:57.754746+00:00"
+  },
+  {
     "id": "4446277969349080053",
     "title": "OpenAI Rolls Out GPT-6.3 Astra With Native Audio and Video Understanding",
     "link": "https://www.provideocoalition.com/gpt-6-3-astra-audio-video-understanding/",

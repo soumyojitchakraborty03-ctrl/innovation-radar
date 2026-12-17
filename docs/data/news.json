@@ -1,5 +1,33 @@
 [
   {
+    "id": "69924757309471646",
+    "title": "You can use Claude to dictate text in other apps and websites now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "source": "AI | The Verge",
+    "category": "AI",
+    "impact_score": 7,
+    "viral_hook": "Claude can now type what you say directly inside any app on your computer.",
+    "summary_and_context": "Anthropic just rolled out a Quick Write beta feature in the Claude desktop app across Windows, Mac, and Linux. Instead of generating text inside a chat window and copying it over, you can now dictate straight into any external text field.",
+    "real_life_example": "A creator can pace around the studio speaking out a rough video outline or client reply and watch it appear directly inside Notion, Slack, or Gmail without touching the keyboard.",
+    "pros": [
+      "Works natively across Windows, Mac, and Linux without needing separate paid dictation apps.",
+      "Eliminates the constant copy-and-paste friction between AI chat windows and your daily software."
+    ],
+    "cons": [
+      "It is currently in beta, so speed, punctuation, and app compatibility may still have rough edges.",
+      "Requires granting desktop-level microphone and input access, which raises privacy concerns for sensitive work."
+    ],
+    "visual_cue": "Split-screen recording of someone speaking into a mic on the left while a clean email or script types itself inside Gmail in real time on the right.",
+    "comment_cta": "Would you ditch your keyboard for native AI dictation, or do you prefer typing everything yourself?",
+    "tags": [
+      "Claude AI",
+      "Voice Dictation",
+      "Productivity",
+      "AI Tools"
+    ],
+    "published_at": "2026-12-17T22:28:04.382228+00:00"
+  },
+  {
     "id": "5492692424226017616",
     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
     "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",

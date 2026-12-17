@@ -1,5 +1,33 @@
 [
   {
+    "id": "5492692424226017616",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "source": "Google DeepMind News",
+    "category": "AI",
+    "impact_score": 8,
+    "viral_hook": "AI voice assistants just stopped waiting for their turn to speak.",
+    "summary_and_context": "Google announced Gemini Live 1 and Gemini Live Duplex 1 to bring full-duplex natural voice conversations to AI. Unlike older voice modes that pause awkwardly like walkie-talkies, duplex models listen and respond simultaneously just like a real person.",
+    "real_life_example": "A solo filmmaker can brainstorm a shot list out loud while driving, interrupting the AI mid-sentence to pivot ideas without losing flow.",
+    "pros": [
+      "Simultaneous listening and speaking removes awkward robotic pauses",
+      "Handles natural interruptions and mid-sentence topic changes smoothly"
+    ],
+    "cons": [
+      "Full-duplex audio can still struggle in loud environments with background voices",
+      "More human-like pacing increases the risk of users over-trusting AI responses"
+    ],
+    "visual_cue": "Split-screen showing a choppy walkie-talkie conversation next to two overlapping real-time audio waveforms reacting instantly.",
+    "comment_cta": "Would you actually prefer talking to an AI that interrupts and reacts in real time?",
+    "tags": [
+      "Voice AI",
+      "Gemini",
+      "Conversational AI",
+      "Duplex"
+    ],
+    "published_at": "2026-12-17T01:25:49.711352+00:00"
+  },
+  {
     "id": "1818738087880619535",
     "title": "Gemini’s computer use is now free on Mac",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",

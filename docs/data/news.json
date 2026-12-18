@@ -1,5 +1,32 @@
 [
   {
+    "id": "7553499378175191090",
+    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "source": "AI | The Verge",
+    "category": "AI",
+    "impact_score": 7,
+    "viral_hook": "Anthropic is paying scientists $100 million to test AI's wildest biology guesses.",
+    "summary_and_context": "Anthropic revealed that its Claude AI agents have generated tens of thousands of potential biological hypotheses. To see if these AI ideas actually hold up in the real world, the company is offering up to $100 million in grants for human researchers to test them in real labs.",
+    "real_life_example": "Instead of spending years brainstorming which proteins might fight a disease, a small biotech lab can grab a Claude hypothesis, get funded, and jump straight to physical testing.",
+    "pros": [
+      "Drastically speeds up early-stage scientific hypothesis generation.",
+      "Unlocks up to $100 million in fresh funding for real-world lab experiments."
+    ],
+    "cons": [
+      "Testing thousands of unverified AI conjectures risks wasting lab time on hallucinations.",
+      "Raises the concern of human scientists becoming lab hands for AI-originated ideas."
+    ],
+    "visual_cue": "Split-screen showing glowing AI code on the left and a scientist pipetting under a microscope on the right, topped with a bold $100M counter.",
+    "comment_cta": "Would you trust a new medicine if an AI originally guessed it?",
+    "tags": [
+      "AI Research",
+      "Claude",
+      "Biotech"
+    ],
+    "published_at": "2026-12-18T15:00:35.520385+00:00"
+  },
+  {
     "id": "69924757309471646",
     "title": "You can use Claude to dictate text in other apps and websites now",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",

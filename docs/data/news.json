@@ -1,5 +1,61 @@
 [
   {
+    "id": "9046559745351672423",
+    "title": "Digital Heaven Launches CaptionMaster Mac App for Open and Closed Captions",
+    "link": "https://www.provideocoalition.com/digital-heaven-captionmaster-mac-captioning-app/",
+    "source": "ProVideo Coalition",
+    "category": "Filmmaking",
+    "impact_score": 7,
+    "viral_hook": "This new Mac app finally fixes the biggest headache in video captioning.",
+    "summary_and_context": "Digital Heaven just launched CaptionMaster, a standalone Mac app built to handle both animated open captions and broadcast-ready closed captions in one workflow. Until now, editors typically had to juggle NLE plugins and specialized subtitling software because most tools only do one format well.",
+    "real_life_example": "If you are delivering a broadcast commercial that also needs vertical social cuts, you can export your compliant closed-caption sidecar file and stylized animated burn-in captions from the exact same project.",
+    "pros": [
+      "Combines animated social-style open captions and professional closed captions in one standalone app",
+      "Uses font metrics for cleaner, more predictable typography and layout alignment"
+    ],
+    "cons": [
+      "Exclusive to Mac, leaving Windows and Linux video editors out",
+      "Adds a separate standalone app step instead of working directly inside Premiere Pro or DaVinci Resolve"
+    ],
+    "visual_cue": "Show a split-screen timeline comparing standard broadcast closed-caption tracks on top with flashy animated vertical-video open captions below.",
+    "comment_cta": "Are built-in editor captions good enough for you, or do you still need dedicated captioning tools?",
+    "tags": [
+      "Filmmaking",
+      "Post Production",
+      "Captioning",
+      "Mac App"
+    ],
+    "published_at": "2026-12-18T20:38:00.632078+00:00"
+  },
+  {
+    "id": "5729400341706392069",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "source": "OpenAI News",
+    "category": "AI",
+    "impact_score": 7,
+    "viral_hook": "ChatGPT is ditching plain text for apps built on the fly.",
+    "summary_and_context": "OpenAI revealed the engineering behind Intelligent UI in ChatGPT, shifting AI responses away from static walls of text. By combining a new response format, a server-side compiler, and platform-native renderers, the system generates interactive interfaces dynamically.",
+    "real_life_example": "Instead of reading endless bullet points when planning a shoot or comparing laptops, you get interactive native widgets, buttons, and layouts directly inside the chat.",
+    "pros": [
+      "Transforms clunky text responses into fast, platform-native interactive interfaces.",
+      "Server-side compilation ensures dynamic UI elements render safely and consistently across devices."
+    ],
+    "cons": [
+      "The compiler and runtime are proprietary to OpenAI rather than open-source for indie builders.",
+      "Dynamic layouts can interrupt users who just want simple, copy-pasteable plain text."
+    ],
+    "visual_cue": "Split-screen comparison showing a long wall of markdown text morphing into sleek, interactive native mobile UI components.",
+    "comment_cta": "Do you prefer classic text answers, or should AI build custom mini-apps for every prompt?",
+    "tags": [
+      "Generative UI",
+      "OpenAI",
+      "AI Engineering",
+      "UX"
+    ],
+    "published_at": "2026-12-18T20:35:48.804953+00:00"
+  },
+  {
     "id": "7553499378175191090",
     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",

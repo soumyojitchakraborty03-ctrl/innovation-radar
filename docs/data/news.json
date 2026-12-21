@@ -1,5 +1,33 @@
 [
   {
+    "id": "7719216029938805764",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "Hugging Face - Blog",
+    "category": "AI",
+    "impact_score": 7,
+    "viral_hook": "Your phone just got 4.5 times faster at running local AI models.",
+    "summary_and_context": "LFM3 models can now run up to 4.5x faster on everyday laptops and smartphones thanks to new DFlash2 drafters. Using lightweight speculative drafting to accelerate token generation, this breakthrough brings snappy on-device AI without relying on cloud servers.",
+    "real_life_example": "A filmmaker or writer on a flight can brainstorm, summarize notes, and rewrite scripts offline on their laptop with near-instant AI replies.",
+    "pros": [
+      "Up to 4.5x faster local inference speed on consumer laptops and phones",
+      "Keeps sensitive data private and offline with zero cloud API fees"
+    ],
+    "cons": [
+      "Peak 4.5x gains depend heavily on hardware and prompt type",
+      "Running an extra drafter adds memory overhead on RAM-limited mobile devices"
+    ],
+    "visual_cue": "Split-screen comparison showing slow standard local text generation versus rapid DFlash2-accelerated output on a smartphone.",
+    "comment_cta": "Would you cancel your AI subscriptions if your phone could run models this fast offline?",
+    "tags": [
+      "Edge AI",
+      "Local LLM",
+      "Speculative Decoding",
+      "Mobile Tech"
+    ],
+    "published_at": "2026-12-21T19:48:47.163650+00:00"
+  },
+  {
     "id": "9046559745351672423",
     "title": "Digital Heaven Launches CaptionMaster Mac App for Open and Closed Captions",
     "link": "https://www.provideocoalition.com/digital-heaven-captionmaster-mac-captioning-app/",

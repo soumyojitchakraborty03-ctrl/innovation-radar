@@ -1,5 +1,61 @@
 [
   {
+    "id": "5178258980654110248",
+    "title": "Meta Muses can now talk to each other",
+    "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "source": "AI | The Verge",
+    "category": "AI",
+    "impact_score": 7,
+    "viral_hook": "Your AI assistant can now negotiate plans directly with your friends' AIs.",
+    "summary_and_context": "Meta just launched the Muse Network, giving personal AI agents the ability to communicate and collaborate with agents owned by your family, friends, and coworkers. Instead of you managing endless group chats, these AIs coordinate in the background to align schedules and share relevant updates automatically.",
+    "real_life_example": "When planning a film shoot or weekend trip, your Muse can talk to your crew's Muses to compare calendars and lock in a call time before anyone sends a single text.",
+    "pros": [
+      "Eliminates tedious back-and-forth scheduling across messy group chats.",
+      "Keeps collaborators aligned automatically by exchanging relevant context in the background."
+    ],
+    "cons": [
+      "Raises serious privacy questions about what personal data your agent shares with others.",
+      "Risks awkward mistakes or unwanted commitments if two AIs misinterpret your preferences."
+    ],
+    "visual_cue": "Show a split-screen animation of two smartphone AI avatars rapidly exchanging calendar icons while the human users sip coffee hands-free.",
+    "comment_cta": "Would you trust your AI to coordinate with your coworkers' AIs behind your back?",
+    "tags": [
+      "AI Agents",
+      "Meta",
+      "Automation",
+      "Tech News"
+    ],
+    "published_at": "2026-12-22T17:33:33.060455+00:00"
+  },
+  {
+    "id": "9219531513859695015",
+    "title": "Bringing real-time security oversight to AI agents",
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source": "Google DeepMind News",
+    "category": "AI",
+    "impact_score": 7,
+    "viral_hook": "Your AI agent just got a built-in security guard watching every move.",
+    "summary_and_context": "Google DeepMind just shared an early assessment of a built-in security oversight agent designed to monitor AI agents in real time. As autonomous AI tools start taking real actions across apps and browsers, catching prompt injections and rogue behavior before damage occurs is becoming essential.",
+    "real_life_example": "If an AI assistant summarizing your inbox encounters a hidden malicious command trying to leak private files, this oversight agent can spot and block the action immediately.",
+    "pros": [
+      "Monitors autonomous AI actions in real time to block prompt injections",
+      "Makes delegating sensitive everyday workflows to AI agents much safer"
+    ],
+    "cons": [
+      "Still an early assessment that may miss clever edge-case attacks",
+      "Running a second oversight layer adds latency and compute cost"
+    ],
+    "visual_cue": "Split-screen animation of an AI agent reading an email on the left while a glowing security scanner intercepts a highlighted malicious command on the right.",
+    "comment_cta": "Would you trust an AI agent with your inbox or bank account if a second AI was watching it?",
+    "tags": [
+      "AI Agents",
+      "AI Safety",
+      "DeepMind",
+      "Cybersecurity"
+    ],
+    "published_at": "2026-12-22T17:33:11.166739+00:00"
+  },
+  {
     "id": "1121164782876609287",
     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
     "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",

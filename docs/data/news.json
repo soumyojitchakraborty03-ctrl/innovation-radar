@@ -1,5 +1,61 @@
 [
   {
+    "id": "1121164782876609287",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "source": "Simon Willison's Weblog",
+    "category": "AI",
+    "impact_score": 8,
+    "viral_hook": "Anthropic just dropped Claude 5.6, but banned it from helping build rival AI.",
+    "summary_and_context": "Anthropic launched Claude 5.6 Sonnet and Opus with major capability upgrades at the exact same price as previous versions. However, the release is sparking massive debate after Anthropic announced upcoming restrictions blocking LLM pretraining research to stop users from discovering AI compute multipliers.",
+    "real_life_example": "If you are a creator or indie developer building tools, scripts, or workflows, you get double the holiday usage limits on smarter models, while AI researchers trying to train competing models hit a strict wall.",
+    "pros": [
+      "Major capability upgrades across both Sonnet 5.6 and Opus 5.6 at zero extra cost.",
+      "Subscribers receive a 2x usage limit and a free reset for the holiday period."
+    ],
+    "cons": [
+      "Upcoming safeguards will block researchers from using Opus for LLM pretraining work.",
+      "Stricter safety guardrails risk triggering false refusals for legitimate machine learning engineers."
+    ],
+    "visual_cue": "Split screen showing the Claude 5.6 release page on the left and a dramatic zoom-in on Sam McCandlish's tweet about blocking pretraining research on the right.",
+    "comment_cta": "Should AI companies block users from using their models to research rival AI?",
+    "tags": [
+      "AI",
+      "Claude",
+      "Anthropic",
+      "LLM"
+    ],
+    "published_at": "2026-12-22T02:07:16.843561+00:00"
+  },
+  {
+    "id": "4151556442722074928",
+    "title": "Quoting Artificial Analysis",
+    "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "source": "Simon Willison's Weblog",
+    "category": "AI",
+    "impact_score": 9,
+    "viral_hook": "Anthropic just took the AI crown while cutting task costs in half.",
+    "summary_and_context": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, jumping straight to first place on the Artificial Analysis Intelligence Index. Not only did Opus 5.6 beat previous leader Fable 5.2, its lowest effort setting even outperforms the old flagship max mode.",
+    "real_life_example": "An indie creator or developer building automated editing and coding workflows can now get smarter AI output twice as often without doubling their monthly API bill.",
+    "pros": [
+      "Ranked number one on the Intelligence Index with a 10-point leap over Opus 5.5.",
+      "Costs less than half per task compared to the previous top model Fable 5.2."
+    ],
+    "cons": [
+      "Benchmark gains do not always translate cleanly to messy real-world coding or creative edge cases.",
+      "Closed proprietary models still lock your workflow into Anthropic pricing and uptime."
+    ],
+    "visual_cue": "Animate a benchmark bar chart overtaking Fable 5.2 while a price tag physically slices in half on screen.",
+    "comment_cta": "Are you switching your daily workflow to Claude 5.6, or waiting to see real-world tests?",
+    "tags": [
+      "Anthropic",
+      "Claude 5.6",
+      "AI Benchmarks",
+      "LLM Pricing"
+    ],
+    "published_at": "2026-12-22T02:07:10.262487+00:00"
+  },
+  {
     "id": "7719216029938805764",
     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
     "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",

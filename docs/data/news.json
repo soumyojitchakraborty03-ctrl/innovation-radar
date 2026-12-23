@@ -1,5 +1,33 @@
 [
   {
+    "id": "7621557256579009011",
+    "title": "Claude is refusing to do a ton of math now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "source": "AI | The Verge",
+    "category": "AI",
+    "impact_score": 7,
+    "viral_hook": "Anthropic just dropped its smartest AI models, and immediately locked down their math.",
+    "summary_and_context": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, calling them their most intelligent public models yet. However, the company also added conservative safeguards blocking them from heavy math tasks and helping pretrain new AI models.",
+    "real_life_example": "If you are an indie developer or researcher asking Claude to solve complex math for a machine learning project, you might suddenly hit a refusal wall.",
+    "pros": [
+      "Delivers major leaps in overall intelligence with Claude Opus 5.6 and Sonnet 5.6.",
+      "Blocks misuse by stopping top models from being used to bootstrap other AI systems."
+    ],
+    "cons": [
+      "Conservative safeguards risk causing false refusals on completely harmless math work.",
+      "Users may feel frustrated getting throttled capabilities from flagship models."
+    ],
+    "visual_cue": "Screen recording of a complex math prompt being typed into Claude, cutting to a bold red refusal banner and the Claude 5.6 release headline.",
+    "comment_cta": "Should AI companies throttle capabilities for safety, or let users access full power?",
+    "tags": [
+      "AI",
+      "Claude",
+      "Anthropic",
+      "AI Safety"
+    ],
+    "published_at": "2026-12-23T19:57:41.808492+00:00"
+  },
+  {
     "id": "2428486362594924081",
     "title": "TECNO reveals a 260mm telephoto adapter for smartphones",
     "link": "https://www.provideocoalition.com/tecno-reveals-a-260mm-telephoto-adapter-for-smartphones/",

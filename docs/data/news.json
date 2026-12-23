@@ -1,5 +1,33 @@
 [
   {
+    "id": "2428486362594924081",
+    "title": "TECNO reveals a 260mm telephoto adapter for smartphones",
+    "link": "https://www.provideocoalition.com/tecno-reveals-a-260mm-telephoto-adapter-for-smartphones/",
+    "source": "ProVideo Coalition",
+    "category": "Filmmaking",
+    "impact_score": 7,
+    "viral_hook": "Your smartphone camera might soon pack a real 260mm telephoto lens.",
+    "summary_and_context": "TECNO unveiled a Triple-Folded Telephoto Extender at its annual Future Lens event, pushing smartphone camera reach to 260mm. Instead of relying on blurry digital cropping, it uses a folded optical path inside an external adapter to deliver serious telephoto compression.",
+    "real_life_example": "Imagine shooting crisp close-ups of a surfer or stage performer from the back row using just your phone, without lugging around a heavy mirrorless rig and a giant zoom lens.",
+    "pros": [
+      "Achieves 260mm telephoto reach using folded optics instead of digital cropping",
+      "Compact triple-folded design keeps the attachment much smaller than traditional telephoto lenses"
+    ],
+    "cons": [
+      "Shown as a Future Lens concept project that could take years to reach consumers",
+      "External clip-on adapters still add bulk and break the pocketable convenience of a phone"
+    ],
+    "visual_cue": "Show a split-screen zooming in from a wide smartphone shot to a distant subject, overlaid with an animation of light bouncing through the triple-folded prism.",
+    "comment_cta": "Would you actually clip a 260mm adapter onto your phone, or just bring a dedicated camera?",
+    "tags": [
+      "Mobile Filmmaking",
+      "Camera Tech",
+      "Optics",
+      "Hardware"
+    ],
+    "published_at": "2026-12-23T13:40:06.150684+00:00"
+  },
+  {
     "id": "9133728073336976685",
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "link": "https://openai.com/index/chatgpt-financial-services-updates",

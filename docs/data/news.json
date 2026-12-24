@@ -1,5 +1,33 @@
 [
   {
+    "id": "262498761883619424",
+    "title": "Datasette Edit (Datasette Advent Day 23)",
+    "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "source": "Simon Willison's Weblog",
+    "category": "Tech",
+    "impact_score": 7,
+    "viral_hook": "You can now edit and AI-clean private databases directly inside your browser.",
+    "summary_and_context": "Datasette Edit just launched as a browser-based tool for creating, modifying, and cleaning SQLite database files locally. Built on WebAssembly as an evolution of Datasette Lite, it keeps your files private on your machine while optionally letting you connect an AI agent via OpenRouter to automate cleanup.",
+    "real_life_example": "Imagine a researcher or creator downloading a messy spreadsheet of production expenses and using an in-browser AI agent to standardize dates and fix typos without ever uploading sensitive files to a cloud server.",
+    "pros": [
+      "Runs locally in your browser via WebAssembly so private data never leaves your device.",
+      "Optional AI agent support automates tedious data exploration and cleanup tasks."
+    ],
+    "cons": [
+      "AI features require bringing your own OpenRouter account and paying API fees.",
+      "Browser memory limits make it less suited for massive multi-gigabyte databases."
+    ],
+    "visual_cue": "Screen recording showing a messy database file dropped into edit.datasette.io, followed by an AI prompt instantly cleaning up disorganized rows in real time.",
+    "comment_cta": "Would you trust an AI agent running in your browser to clean up your important data?",
+    "tags": [
+      "WebAssembly",
+      "SQLite",
+      "AI Agents",
+      "Data Tools"
+    ],
+    "published_at": "2026-12-24T06:09:37.234279+00:00"
+  },
+  {
     "id": "7621557256579009011",
     "title": "Claude is refusing to do a ton of math now",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",

@@ -1,5 +1,33 @@
 [
   {
+    "id": "7525102739948339104",
+    "title": "AtomOS 12.9.0 Adds On-Device Display Calibration to Ninja Recorders",
+    "link": "https://www.provideocoalition.com/atomos-12-9-0-update/",
+    "source": "ProVideo Coalition",
+    "category": "Filmmaking",
+    "impact_score": 7,
+    "viral_hook": "Your field monitor is probably lying to you, and Atomos just fixed it.",
+    "summary_and_context": "Atomos released AtomOS 12.9.0 for the Ninja RAW, TX, and TX GO, adding direct on-device display calibration alongside expanded camera control and touch-to-focus. Previously, fixing color drift on a field monitor meant connecting a laptop and running external software, so this update removes a major bottleneck for on-set color accuracy.",
+    "real_life_example": "Imagine prepping for a client shoot and noticing skin tones look off—now an indie filmmaker can plug a USB colorimeter straight into the Ninja and calibrate it on set in minutes.",
+    "pros": [
+      "Calibrates your monitor directly on-device with zero laptops or external calibration software required.",
+      "Expands touch-to-focus and camera controls for faster solo and run-and-gun setups."
+    ],
+    "cons": [
+      "Limited to the Ninja RAW, Ninja TX, and Ninja TX GO, leaving older Ninja models behind.",
+      "Still requires owning or buying a compatible USB colorimeter like the X-Rite i1D3."
+    ],
+    "visual_cue": "Show a USB colorimeter hanging over an Atomos Ninja screen mounted on a camera rig while the on-screen calibration bar completes.",
+    "comment_cta": "Do you actually calibrate your field monitors, or do you just trust the screen out of the box?",
+    "tags": [
+      "Filmmaking",
+      "Atomos",
+      "Camera Gear",
+      "Color Accuracy"
+    ],
+    "published_at": "2026-12-24T19:57:53.244204+00:00"
+  },
+  {
     "id": "262498761883619424",
     "title": "Datasette Edit (Datasette Advent Day 23)",
     "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",

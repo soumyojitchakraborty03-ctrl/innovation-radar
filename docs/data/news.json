@@ -1,5 +1,61 @@
 [
   {
+    "id": "7662991684107225659",
+    "title": "ASUS Announces ROG OLED Monitors for CES 2027 With Refresh Modes Up to 750Hz",
+    "link": "https://www.provideocoalition.com/asus-rog-oled-monitors-ces-2027/",
+    "source": "ProVideo Coalition",
+    "category": "Tech",
+    "impact_score": 7,
+    "viral_hook": "Monitors just hit 750Hz on OLED, and your eyes might barely keep up.",
+    "summary_and_context": "ASUS unveiled five new ROG OLED monitors ahead of CES 2027, featuring 31.5-inch 4K and 26.5-inch QHD models with refresh modes up to 750Hz. Built with Tandem RGB QD-OLED panels, this lineup pushes display speed far past current 240Hz and 480Hz standards.",
+    "real_life_example": "Competitive gamers and editors reviewing high-frame-rate action footage can track rapid camera pans with practically zero motion blur.",
+    "pros": [
+      "Refresh modes up to 750Hz deliver unprecedented motion clarity on OLED.",
+      "Tandem RGB QD-OLED panels improve brightness efficiency and panel lifespan."
+    ],
+    "cons": [
+      "Actually driving 750 frames per second demands extreme GPU power and resolution trade-offs.",
+      "Flagship ROG OLED displays typically launch at steep enthusiast price points."
+    ],
+    "visual_cue": "Show a slow-motion macro pan across a screen comparing blurry 60Hz text against razor-sharp ultra-high-refresh motion.",
+    "comment_cta": "Can human eyes even notice a difference past 240Hz, or is 750Hz pure overkill?",
+    "tags": [
+      "OLED",
+      "Display Tech",
+      "Hardware",
+      "CES 2027"
+    ],
+    "published_at": "2026-12-26T13:00:45.727513+00:00"
+  },
+  {
+    "id": "633991968668255948",
+    "title": "Adobe Camera Raw 19.1 Adds Analog Film Negative Conversion and Lighting Masks",
+    "link": "https://www.provideocoalition.com/adobe-camera-raw-19-1-update/",
+    "source": "ProVideo Coalition",
+    "category": "Filmmaking",
+    "impact_score": 7,
+    "viral_hook": "Adobe just solved the biggest headache for anyone still shooting real film.",
+    "summary_and_context": "Adobe Camera Raw 19.1 just launched with a built-in Analog Film tool for converting scanned negatives and new Lighting masks for reshaping light. Until now, film photographers and directors relied on expensive third-party plugins or clunky manual curves to remove orange film casts and fix uneven scanner lighting.",
+    "real_life_example": "If you shoot a roll of 35mm behind-the-scenes stills on set and scan them with a digital camera, you can now drop the whole roll into Camera Raw to auto-crop borders, fix uneven backlight, and batch-convert every frame in seconds.",
+    "pros": [
+      "Automates negative inversion, border cropping, and uneven illumination fixes natively inside Adobe's workflow.",
+      "Adds dedicated Lighting masks so you can sculpt directional light in post without starting over."
+    ],
+    "cons": [
+      "Requires an ongoing Adobe Creative Cloud subscription instead of a one-time plugin purchase.",
+      "Purists may still prefer specialized tools like Negative Lab Pro for granular film-stock emulation."
+    ],
+    "visual_cue": "Split-screen showing a raw orange 35mm film negative scan snapping into a clean, color-balanced positive photo with a cursor dragging a Lighting mask across the subject.",
+    "comment_cta": "Does this replace third-party film plugins for you, or are you sticking to your current workflow?",
+    "tags": [
+      "Adobe Camera Raw",
+      "Analog Film",
+      "Color Grading",
+      "Photography"
+    ],
+    "published_at": "2026-12-26T12:58:23.573921+00:00"
+  },
+  {
     "id": "7525102739948339104",
     "title": "AtomOS 12.9.0 Adds On-Device Display Calibration to Ninja Recorders",
     "link": "https://www.provideocoalition.com/atomos-12-9-0-update/",

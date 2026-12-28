@@ -1,5 +1,89 @@
 [
   {
+    "id": "1245230919348762113",
+    "title": "Osmo Film Set MCP Launches With Tested Support for AMIRA, KOMODO 6K and FX3",
+    "link": "https://www.provideocoalition.com/osmo-film-set-mcp-ai-camera-control/",
+    "source": "ProVideo Coalition",
+    "category": "Filmmaking",
+    "impact_score": 7,
+    "viral_hook": "AI agents can now take direct control of cinema cameras on set.",
+    "summary_and_context": "Developer Will Hoppin just released Osmo Film Set MCP, a free open-source tool that lets AI agents check and control professional cameras. Built on the Model Context Protocol, it creates a unified bridge between AI assistants and gear like the ARRI AMIRA, RED KOMODO 6K, and Sony FX3.",
+    "real_life_example": "A solo creator or indie crew can ask an AI assistant to verify matching frame rates, shutter angles, and battery status across multiple mismatched cameras before hitting record.",
+    "pros": [
+      "Completely free and open-source on GitHub under a permissive MIT license.",
+      "Uses a unified device interface so developers can easily add drivers for more cinema gear."
+    ],
+    "cons": [
+      "It is an early version 0.1.0 release that requires technical setup to run.",
+      "Giving an AI agent control over live camera settings introduces risk during high-stakes shoots."
+    ],
+    "visual_cue": "Split screen showing a terminal executing AI camera commands on the left and a Sony FX3 or RED KOMODO screen updating its settings in real time on the right.",
+    "comment_cta": "Would you trust an AI agent to adjust your camera settings on a live shoot?",
+    "tags": [
+      "Open Source",
+      "AI Agents",
+      "Cinema Cameras",
+      "MCP"
+    ],
+    "published_at": "2026-12-28T16:51:01.518693+00:00"
+  },
+  {
+    "id": "8643509241728126476",
+    "title": "New 200MP ISOCELL HPU: the biggest sensor from Samsung",
+    "link": "https://www.provideocoalition.com/new-200mp-isocell-hpu-the-biggest-sensor-from-samsung/",
+    "source": "ProVideo Coalition",
+    "category": "Filmmaking",
+    "impact_score": 7,
+    "viral_hook": "Samsung's biggest 200MP camera sensor just launched, and it almost hits one inch.",
+    "summary_and_context": "Samsung officially announced the 200MP ISOCELL HPU, a massive 1/1.1-inch sensor that becomes the largest camera sensor in the company's lineup. While rival brands have already adopted 1-inch sensors, Samsung is closing the gap by pairing near-1-inch light gathering with ultra-high 200-megapixel resolution.",
+    "real_life_example": "Imagine filming a moody street scene or concert on your phone at night and cropping deep into the shot during editing without the footage falling apart into noisy mush.",
+    "pros": [
+      "Captures noticeably more light and cleaner shadows thanks to the larger 1/1.1-inch surface area.",
+      "Unlocks flexible digital zoom and aggressive reframing in post-production using 200-megapixel resolution."
+    ],
+    "cons": [
+      "Still falls slightly short of true 1-inch smartphone sensors already used by competitors like Sony.",
+      "Packing 200 million tiny pixels onto one sensor can lead to heavy processing demands and rolling shutter risk."
+    ],
+    "visual_cue": "Show an animated scale graphic comparing a standard smartphone sensor, the 1/1.1-inch ISOCELL HPU, and a 1-inch sensor before punching into a 200MP night photo.",
+    "comment_cta": "Would you rather have 200 megapixels on your phone or a true 1-inch sensor with lower resolution?",
+    "tags": [
+      "Mobile Filmmaking",
+      "Camera Tech",
+      "Samsung",
+      "Hardware"
+    ],
+    "published_at": "2026-12-28T16:47:39.467232+00:00"
+  },
+  {
+    "id": "7477025747434762319",
+    "title": "The new MotionVFX tools in Final Cut Pro 13",
+    "link": "https://www.provideocoalition.com/the-new-motionvfx-tools-in-final-cut-pro-13/",
+    "source": "ProVideo Coalition",
+    "category": "Filmmaking",
+    "impact_score": 7,
+    "viral_hook": "Final Cut Pro 13 just gained actual MotionVFX plug-ins, not just basic templates.",
+    "summary_and_context": "The recent Final Cut Pro 13 update brings a large batch of new MotionVFX tools directly to FCP editors and Motion animators. Beyond standard titles and transitions, the release includes true plug-in tools that expand what you can build natively.",
+    "real_life_example": "A solo YouTuber or commercial editor can pull off polished effects and motion adjustments right on the timeline without buying extra plug-in packs or leaving Final Cut.",
+    "pros": [
+      "Adds dedicated MotionVFX plug-in tools directly into Final Cut Pro 13 at no extra cost.",
+      "Supports both Final Cut Pro editors and Apple Motion animators in one unified workflow."
+    ],
+    "cons": [
+      "Remains locked to the Apple ecosystem, leaving Windows and Resolve editors out.",
+      "Complex custom animations may still require diving into Apple Motion or external compositors."
+    ],
+    "visual_cue": "Screen recording of the Final Cut Pro 13 effects browser dragging a new MotionVFX plug-in onto raw footage with an instant before-and-after wipe.",
+    "comment_cta": "Is this Final Cut Pro 13 update enough to win back editors from DaVinci Resolve?",
+    "tags": [
+      "Final Cut Pro",
+      "MotionVFX",
+      "Video Editing",
+      "Filmmaking"
+    ],
+    "published_at": "2026-12-28T16:44:44.231104+00:00"
+  },
+  {
     "id": "7662991684107225659",
     "title": "ASUS Announces ROG OLED Monitors for CES 2027 With Refresh Modes Up to 750Hz",
     "link": "https://www.provideocoalition.com/asus-rog-oled-monitors-ces-2027/",

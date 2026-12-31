@@ -1,5 +1,33 @@
 [
   {
+    "id": "7014626563866219658",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "link": "https://huggingface.co/blog/agentic-resource-discovery",
+    "source": "Hugging Face - Blog",
+    "category": "AI",
+    "impact_score": 7,
+    "viral_hook": "AI agents just got a universal map to the world's open data.",
+    "summary_and_context": "Agentic Resource Discovery 1.0 and Banyan have launched to standardize how autonomous AI agents discover and connect to global open datasets. Until now, developers had to manually wire up custom integrations for each public database, bottlenecking what AI agents could reliably research on their own.",
+    "real_life_example": "A filmmaker or journalist can ask an AI research assistant to cross-reference local census figures with environmental reports, and the agent can automatically locate and pull verified public datasets instead of hallucinating stats.",
+    "pros": [
+      "Cuts down manual API plumbing for developers building autonomous AI research tools.",
+      "Helps ground AI outputs in live, verifiable public datasets instead of outdated training data."
+    ],
+    "cons": [
+      "Real-world impact depends on open data providers actually adopting the new discovery standard.",
+      "Agents can still misinterpret messy, incomplete, or inconsistently formatted public records."
+    ],
+    "visual_cue": "Show a chaotic web of broken API endpoints on screen transforming into a clean animated network diagram connecting an AI agent directly to labeled public data repositories.",
+    "comment_cta": "Would you trust an AI agent to pull live public data for your work without double-checking every source?",
+    "tags": [
+      "AI Agents",
+      "Open Data",
+      "Developer Tools",
+      "Automation"
+    ],
+    "published_at": "2026-12-31T19:53:16.458208+00:00"
+  },
+  {
     "id": "5300337154833127142",
     "title": "Adobe Firefly Combines Multi-Model Video Generation With Clip Editing",
     "link": "https://www.provideocoalition.com/adobe-firefly-ai-video-generator/",

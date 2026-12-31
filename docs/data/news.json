@@ -1,5 +1,33 @@
 [
   {
+    "id": "5300337154833127142",
+    "title": "Adobe Firefly Combines Multi-Model Video Generation With Clip Editing",
+    "link": "https://www.provideocoalition.com/adobe-firefly-ai-video-generator/",
+    "source": "ProVideo Coalition",
+    "category": "Filmmaking",
+    "impact_score": 7,
+    "viral_hook": "Adobe now lets rival AI video models compete inside one editor.",
+    "summary_and_context": "Adobe updated Firefly to turn text or images into video while letting creators switch between Adobe and partner AI models on the same prompt. Instead of juggling multiple web apps for storyboards and B-roll, filmmakers can generate, compare, and edit clips in one workflow.",
+    "real_life_example": "Imagine pitching a commercial where you run one prompt across multiple AI video models, pick the cleanest shot, and trim it straight into your client storyboard in minutes.",
+    "pros": [
+      "Compare Adobe and partner video models side by side without switching apps.",
+      "Built-in clip editing streamlines turning raw prompts into usable B-roll and social cuts."
+    ],
+    "cons": [
+      "Ties your workflow into Adobe's subscription ecosystem and credit limits.",
+      "AI video clips still struggle with complex physics and shot-to-shot consistency."
+    ],
+    "visual_cue": "Screen recording showing one text prompt generating two different AI model clips side by side, then dragging the best clip onto a timeline.",
+    "comment_cta": "Would you switch to an all-in-one AI video hub, or stick with standalone models?",
+    "tags": [
+      "AI Video",
+      "Adobe Firefly",
+      "Filmmaking",
+      "Workflow"
+    ],
+    "published_at": "2026-12-31T00:02:55.521863+00:00"
+  },
+  {
     "id": "1245230919348762113",
     "title": "Osmo Film Set MCP Launches With Tested Support for AMIRA, KOMODO 6K and FX3",
     "link": "https://www.provideocoalition.com/osmo-film-set-mcp-ai-camera-control/",

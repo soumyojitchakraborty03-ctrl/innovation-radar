@@ -1,5 +1,61 @@
 [
   {
+    "id": "8960626348995534412",
+    "title": "Grok 5 and River-1-Base",
+    "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "source": "Simon Willison's Weblog",
+    "category": "AI",
+    "impact_score": 8,
+    "viral_hook": "SpaceX just trained a 1.8 trillion parameter AI model in eleven days.",
+    "summary_and_context": "SpaceX Super Intelligence launched Grok 5 alongside another year-end release called River-1-Base, sharing rare details about its 1.8 trillion parameter looped transformer architecture. Trained on 100 trillion tokens across 220,000 NVIDIA GPUs, it jumps 25 points over Grok 4.7 to tie Gemini 4 Neon.",
+    "real_life_example": "For engineers and technical creators building complex hardware or simulation pipelines, this delivers sharper coding and physics reasoning grounded in real-world aerospace and robotics data.",
+    "pros": [
+      "Jumps 25 benchmark points over Grok 4.7 and excels on real-world engineering tasks.",
+      "Provides rare transparency into its C++ training stack, looped transformer design, and rack power usage."
+    ],
+    "cons": [
+      "Still trails the top flagship models from OpenAI and Anthropic on independent benchmarks.",
+      "Relies on a massive 220,000-GPU cluster drawing up to 136 kilowatts per server rack."
+    ],
+    "visual_cue": "Show the Artificial Analysis score comparison chart alongside fast B-roll of liquid-cooled NVIDIA GPU server racks and the 1.8T parameter spec callout.",
+    "comment_cta": "Would you trust an engineering-focused AI over the top general-purpose models for your daily work?",
+    "tags": [
+      "Frontier AI",
+      "Grok 5",
+      "Looped Transformer",
+      "GPU Clusters"
+    ],
+    "published_at": "2027-01-01T01:25:32.605549+00:00"
+  },
+  {
+    "id": "4090536510495620961",
+    "title": "unkernel",
+    "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+    "source": "Simon Willison's Weblog",
+    "category": "Tech",
+    "impact_score": 8,
+    "viral_hook": "You can now run a real Linux kernel directly inside your web browser.",
+    "summary_and_context": "Open-source creator Pooya Parsa released unkernel, a real Linux kernel compiled directly into WebAssembly. Unlike older projects that slowly emulate an entire computer, unkernel handles system calls natively in WASM for tiny, fast browser and server sandboxes.",
+    "real_life_example": "Developers and AI coding agents can spin up a completely isolated Linux micro-VM in milliseconds right inside a browser tab or a one-line Python script without risking their main computer.",
+    "pros": [
+      "Much smaller and faster than full hardware emulators like v86.",
+      "Already supports Python and Rust micro-VMs via Wasmtime."
+    ],
+    "cons": [
+      "Still a young project compared to mature container and VM tools.",
+      "WebAssembly constraints limit compatibility with standard native x86 binaries."
+    ],
+    "visual_cue": "Show a split-screen of a Chrome tab instantly outputting a Linux kernel terminal alongside a terminal running the one-line Python uv command.",
+    "comment_cta": "Would you trust an AI agent running inside a browser-based Linux sandbox on your computer?",
+    "tags": [
+      "Open Source",
+      "WebAssembly",
+      "Linux",
+      "Sandboxing"
+    ],
+    "published_at": "2027-01-01T01:24:58.467414+00:00"
+  },
+  {
     "id": "7014626563866219658",
     "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
     "link": "https://huggingface.co/blog/agentic-resource-discovery",

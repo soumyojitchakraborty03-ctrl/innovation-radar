@@ -1,5 +1,33 @@
 [
   {
+    "id": "2007730291810814729",
+    "title": "CES 2027: Samsung, LG and Hisense promise a new era for TV",
+    "link": "https://www.provideocoalition.com/ces-2027-samsung-lg-and-hisense-promise-a-new-era-for-tv/",
+    "source": "ProVideo Coalition",
+    "category": "Tech",
+    "impact_score": 7,
+    "viral_hook": "TVs just hit 5,200 nits of brightness, changing how we watch movies forever.",
+    "summary_and_context": "At CES, Samsung, LG, and Hisense unveiled next-gen display hardware, including a massive 97-inch OLED and a 5,200-nit QD-OLED panel. Pushing peak brightness and color reproduction this far brings consumer screens closer to professional cinema reference monitors.",
+    "real_life_example": "If you watch a dark sci-fi movie in a sunlit living room or color-grade HDR content as a filmmaker, bright highlights and shadow details stay crisp without shutting the blinds.",
+    "pros": [
+      "5,200-nit peak brightness delivers extreme HDR contrast even in brightly lit rooms",
+      "Upgraded color reproduction and massive 97-inch OLED panels bring theater-grade visuals home"
+    ],
+    "cons": [
+      "Flagship CES display breakthroughs typically launch with sky-high price tags",
+      "Most streaming content and films are still mastered for much lower brightness targets"
+    ],
+    "visual_cue": "Split-screen showing a washed-out dark movie scene in a sunny room versus a vibrant HDR screen with a bold 5,200 Nits callout graphic.",
+    "comment_cta": "Do we actually need 5,200-nit TVs at home, or is screen brightness getting out of hand?",
+    "tags": [
+      "Display Tech",
+      "OLED",
+      "HDR",
+      "CES"
+    ],
+    "published_at": "2027-01-02T13:38:13.937230+00:00"
+  },
+  {
     "id": "8960626348995534412",
     "title": "Grok 5 and River-1-Base",
     "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
